@@ -105,7 +105,7 @@ export default function DashboardClient({ initialData }: DashboardClientProps) {
             {/* Right Quick Actions */}
             <div className="flex items-center space-x-3">
               <a
-                href="https://wa.me/923160513841?text=Hi%20AR%20Events%20Co,%20I%20need%20assistance%20with%20my%20event%20booking."
+                href="https://wa.me/923174905499?text=Hi%20AR%20Events%20Co,%20I%20need%20assistance%20with%20my%20event%20booking."
                 target="_blank"
                 rel="noreferrer"
                 className="hidden md:inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-lg bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-800 text-xs font-semibold transition-colors"
@@ -545,7 +545,7 @@ export default function DashboardClient({ initialData }: DashboardClientProps) {
 
                           <div className="flex items-center space-x-2.5">
                             <a
-                              href={`https://wa.me/923160513841?text=Hi%20AR%20Events%20Co,%20inquiring%20about%20booking%20${b.reference}`}
+                              href={`https://wa.me/923174905499?text=Hi%20AR%20Events%20Co,%20inquiring%20about%20booking%20${b.reference}`}
                               target="_blank"
                               rel="noreferrer"
                               className="px-3.5 py-2 rounded-lg bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-800 text-xs font-semibold transition-colors flex items-center space-x-1.5"
@@ -682,7 +682,7 @@ export default function DashboardClient({ initialData }: DashboardClientProps) {
                 </div>
                 <div className="flex justify-between text-xs">
                   <span className="text-brand-navy-500">WhatsApp Hotline:</span>
-                  <span className="font-bold text-emerald-700">+92 316 0513841</span>
+                  <span className="font-bold text-emerald-700">+92 317 4905499</span>
                 </div>
                 <div className="flex justify-between text-xs">
                   <span className="text-brand-navy-500">Service Coverage:</span>
@@ -690,7 +690,7 @@ export default function DashboardClient({ initialData }: DashboardClientProps) {
                 </div>
               </div>
               <a
-                href="https://wa.me/923160513841"
+                href="https://wa.me/923174905499"
                 target="_blank"
                 rel="noreferrer"
                 className="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs transition-colors flex items-center justify-center space-x-2"

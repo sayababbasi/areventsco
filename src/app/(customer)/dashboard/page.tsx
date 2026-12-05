@@ -61,7 +61,7 @@ export default async function CustomerDashboardPage() {
     user: {
       name: customer?.user?.name || sessionUser?.name || "Fatima Zahra",
       email: customer?.user?.email || sessionUser?.email || "fatima.z@gmail.com",
-      phone: customer?.user?.phone || sessionUser?.phone || "0316 0513841",
+      phone: customer?.user?.phone || sessionUser?.phone || "0317 4905499",
     },
     city: customer?.city || "Islamabad",
     address: customer?.address || "House 42, Street 19, Sector F-7/2, Islamabad",

@@ -37,7 +37,7 @@ export function FloatingActionsMenu() {
           onMouseLeave={() => setActiveItem(null)}
         >
           <a
-            href="tel:+923160513841"
+            href="tel:+923174905499"
             className="w-12 h-12 flex items-center justify-center text-brand-gold-300 hover:text-brand-navy-950 hover:bg-brand-gold-400 transition-all duration-200"
             aria-label="Customer Support"
           >
@@ -57,14 +57,14 @@ export function FloatingActionsMenu() {
                     <span className="text-xs font-bold uppercase tracking-wider">Customer Support</span>
                   </div>
                   <p className="text-sm font-semibold text-white tracking-wide">
-                    +92 316 0513841
+                    +92 317 4905499
                   </p>
                   <p className="text-[11px] text-brand-navy-300">
                     Available 7 days: 10:00 AM – 10:00 PM
                   </p>
                   <div className="pt-1.5">
                     <a
-                      href="tel:+923160513841"
+                      href="tel:+923174905499"
                       className="inline-flex items-center text-xs font-semibold text-brand-gold-400 hover:text-brand-gold-300 underline underline-offset-2"
                     >
                       <span>Click to Call Now</span>
@@ -191,7 +191,7 @@ export function FloatingActionsMenu() {
           onMouseLeave={() => setActiveItem(null)}
         >
           <a
-            href="https://wa.me/923160513841"
+            href="https://wa.me/923174905499"
             target="_blank"
             rel="noopener noreferrer"
             className="w-12 h-12 flex items-center justify-center text-brand-gold-300 hover:text-white hover:bg-emerald-600 transition-all duration-200"
@@ -220,7 +220,7 @@ export function FloatingActionsMenu() {
                   </p>
                   <div className="pt-1.5">
                     <a
-                      href="https://wa.me/923160513841"
+                      href="https://wa.me/923174905499"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition shadow-sm"

@@ -696,7 +696,7 @@ export default function BookingPage() {
                     <input
                       type="tel"
                       required
-                      placeholder="0316 0513841"
+                      placeholder="0317 4905499"
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       className="w-full px-3.5 py-2 text-xs rounded-lg border border-brand-warm-300 focus:ring-2 focus:ring-brand-gold-400 font-medium"

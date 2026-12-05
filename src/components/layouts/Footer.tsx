@@ -44,7 +44,7 @@ export function Footer() {
                 <Facebook className="w-4 h-4" />
               </a>
               <a
-                href="https://wa.me/923160513841"
+                href="https://wa.me/923174905499"
                 target="_blank"
                 rel="noreferrer"
                 className="p-2.5 rounded-full bg-brand-navy-900 text-brand-gold-400 hover:bg-emerald-600 hover:text-white transition-all"
@@ -124,8 +124,8 @@ export function Footer() {
               </div>
               <div className="flex items-center space-x-3">
                 <Phone className="w-4 h-4 text-brand-gold-400 flex-shrink-0" />
-                <a href="https://wa.me/923160513841" target="_blank" rel="noopener noreferrer" className="hover:text-brand-gold-400 transition-colors">
-                  +92 316 0513841
+                <a href="https://wa.me/923174905499" target="_blank" rel="noopener noreferrer" className="hover:text-brand-gold-400 transition-colors">
+                  +92 317 4905499
                 </a>
               </div>
               <div className="flex items-center space-x-3">

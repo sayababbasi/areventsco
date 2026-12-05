@@ -158,7 +158,7 @@ async function runAudit() {
   const validBookingInput = {
     name: "Saqib Abbasi",
     email: "saqib@revoticai.com",
-    phone: "03160513841",
+    phone: "03174905499",
     city: "Islamabad",
     address: "F-7/2, Islamabad",
     eventDate: "2026-10-15",

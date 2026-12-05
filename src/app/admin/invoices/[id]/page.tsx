@@ -299,7 +299,7 @@ export default function AdminInvoiceDetailPage() {
                 Islamabad &amp; Rawalpindi&apos;s Premier Birthday &amp; Event Planners
               </p>
               <div className="text-xs text-brand-navy-500 mt-1">
-                Phone: +92 316 0513841 • Email: info@areventsco.com • Web: areventsco.com
+                Phone: +92 317 4905499 • Email: info@areventsco.com • Web: areventsco.com
               </div>
             </div>
 
